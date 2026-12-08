@@ -1,0 +1,436 @@
+{
+  "quote_age_ms": [
+    500,
+    100
+  ],
+  "clock_columns": [
+    "timestamp",
+    "local_timestamp"
+  ],
+  "days": [
+    {
+      "date": "2026-10-01",
+      "inputs": {
+        "quotes": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz",
+          "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34",
+          "bytes": 24034504
+        },
+        "trades": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/10/01/BTCUSDT.csv.gz",
+          "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3",
+          "bytes": 24112509
+        }
+      },
+      "trades": 3246752,
+      "per_case": {
+        "timestamp_500ms": {
+          "retained": 3237906,
+          "coverage_pct": 99.72754309537655,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.28928897294795963,
+              "mid_move_bps": -0.8102335179341374,
+              "markout_bps": -0.5209445449853833
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.28928897294795963,
+              "mid_move_bps": -0.8987204580744275,
+              "markout_bps": -0.6094314851266303
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.28928897294795963,
+              "mid_move_bps": -0.9690248252419619,
+              "markout_bps": -0.6797358522940046
+            }
+          ]
+        },
+        "timestamp_100ms": {
+          "retained": 2624145,
+          "coverage_pct": 80.82369703629966,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.30119386879629906,
+              "mid_move_bps": -0.8405979370652686,
+              "markout_bps": -0.5394040682684215
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.30119386879629906,
+              "mid_move_bps": -0.9276581729140794,
+              "markout_bps": -0.6264643041182065
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.30119386879629906,
+              "mid_move_bps": -1.008904058760401,
+              "markout_bps": -0.7077101899639141
+            }
+          ]
+        },
+        "local_timestamp_500ms": {
+          "retained": 3237483,
+          "coverage_pct": 99.71451469037365,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.26525958020217083,
+              "mid_move_bps": -0.7852682917692949,
+              "markout_bps": -0.5200087115664628
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.26525958020217083,
+              "mid_move_bps": -0.875424721633591,
+              "markout_bps": -0.6101651414315015
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.26525958020217083,
+              "mid_move_bps": -0.9453955999226693,
+              "markout_bps": -0.680136019720512
+            }
+          ]
+        },
+        "local_timestamp_100ms": {
+          "retained": 2627758,
+          "coverage_pct": 80.93497747903135,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.275704027542806,
+              "mid_move_bps": -0.8137201998606787,
+              "markout_bps": -0.5380161723174808
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.275704027542806,
+              "mid_move_bps": -0.9014059776907756,
+              "markout_bps": -0.6257019501484502
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.275704027542806,
+              "mid_move_bps": -0.975566422178634,
+              "markout_bps": -0.6998623946355531
+            }
+          ]
+        }
+      },
+      "common_cohort": {
+        "timestamp_500ms": {
+          "retained": 2596779,
+          "coverage_pct": 79.98082391263638,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -0.8400361941887015,
+              "markout_bps": -0.5397861085729777
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -0.9265418320732248,
+              "markout_bps": -0.6262917464583992
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -1.003075522875274,
+              "markout_bps": -0.7028254372599607
+            }
+          ]
+        },
+        "timestamp_100ms": {
+          "retained": 2596779,
+          "coverage_pct": 79.98082391263638,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -0.8400361941887015,
+              "markout_bps": -0.5397861085729777
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -0.9265418320732248,
+              "markout_bps": -0.6262917464583992
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.30025008561523026,
+              "mid_move_bps": -1.003075522875274,
+              "markout_bps": -0.7028254372599607
+            }
+          ]
+        },
+        "local_timestamp_500ms": {
+          "retained": 2596779,
+          "coverage_pct": 79.98082391263638,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.8140832200621289,
+              "markout_bps": -0.5391788403295144
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.9020156084920297,
+              "markout_bps": -0.6271112287603431
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.9772827240477256,
+              "markout_bps": -0.7023783443153768
+            }
+          ]
+        },
+        "local_timestamp_100ms": {
+          "retained": 2596779,
+          "coverage_pct": 79.98082391263638,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.8140832200621289,
+              "markout_bps": -0.5391788403295144
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.9020156084920297,
+              "markout_bps": -0.6271112287603431
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.2749043797321306,
+              "mid_move_bps": -0.9772827240477256,
+              "markout_bps": -0.7023783443153768
+            }
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "inputs": {
+        "quotes": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz",
+          "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b",
+          "bytes": 17613470
+        },
+        "trades": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/11/01/BTCUSDT.csv.gz",
+          "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4",
+          "bytes": 9541742
+        }
+      },
+      "trades": 1190743,
+      "per_case": {
+        "timestamp_500ms": {
+          "retained": 1183296,
+          "coverage_pct": 99.37459216640366,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.32081197631868846,
+              "mid_move_bps": -0.7897038637036652,
+              "markout_bps": -0.4688918873851083
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.32081197631868846,
+              "mid_move_bps": -0.8967208628480534,
+              "markout_bps": -0.5759088865295355
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.32081197631868846,
+              "mid_move_bps": -1.0478698196183116,
+              "markout_bps": -0.7270578432992417
+            }
+          ]
+        },
+        "timestamp_100ms": {
+          "retained": 766444,
+          "coverage_pct": 64.36687009707384,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.3820009077346078,
+              "mid_move_bps": -0.8794168910971152,
+              "markout_bps": -0.49741598336275133
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.3820009077346078,
+              "mid_move_bps": -0.9823224804303416,
+              "markout_bps": -0.6003215726956901
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.3820009077346078,
+              "mid_move_bps": -1.1626994235961914,
+              "markout_bps": -0.7806985158618549
+            }
+          ]
+        },
+        "local_timestamp_500ms": {
+          "retained": 1183300,
+          "coverage_pct": 99.37492809111622,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.3152067566459038,
+              "mid_move_bps": -0.7839954054338854,
+              "markout_bps": -0.4687886487881428
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.3152067566459038,
+              "mid_move_bps": -0.8911073001974216,
+              "markout_bps": -0.5759005435515466
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.3152067566459038,
+              "mid_move_bps": -1.0417510620688704,
+              "markout_bps": -0.7265443054226314
+            }
+          ]
+        },
+        "local_timestamp_100ms": {
+          "retained": 769230,
+          "coverage_pct": 64.6008416593673,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.3849503727718815,
+              "mid_move_bps": -0.8911314820516935,
+              "markout_bps": -0.5061811092800438
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.3849503727718815,
+              "mid_move_bps": -1.0033093247691076,
+              "markout_bps": -0.6183589519971217
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.3849503727718815,
+              "mid_move_bps": -1.1723656781119027,
+              "markout_bps": -0.7874153053402698
+            }
+          ]
+        }
+      },
+      "common_cohort": {
+        "timestamp_500ms": {
+          "retained": 755407,
+          "coverage_pct": 63.43996983396081,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -0.8774261193160188,
+              "markout_bps": -0.5009980117794909
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -0.9820324706444805,
+              "markout_bps": -0.605604363107834
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -1.1622976970316494,
+              "markout_bps": -0.7858695894952935
+            }
+          ]
+        },
+        "timestamp_100ms": {
+          "retained": 755407,
+          "coverage_pct": 63.43996983396081,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -0.8774261193160188,
+              "markout_bps": -0.5009980117794909
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -0.9820324706444805,
+              "markout_bps": -0.605604363107834
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.37642810753659883,
+              "mid_move_bps": -1.1622976970316494,
+              "markout_bps": -0.7858695894952935
+            }
+          ]
+        },
+        "local_timestamp_500ms": {
+          "retained": 755407,
+          "coverage_pct": 63.43996983396081,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -0.8704744398960337,
+              "markout_bps": -0.5008969685807193
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -0.97522815940565,
+              "markout_bps": -0.60565068809014
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -1.1543608303369806,
+              "markout_bps": -0.784783359021823
+            }
+          ]
+        },
+        "local_timestamp_100ms": {
+          "retained": 755407,
+          "coverage_pct": 63.43996983396081,
+          "means": [
+            {
+              "seconds": 1,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -0.8704744398960337,
+              "markout_bps": -0.5008969685807193
+            },
+            {
+              "seconds": 5,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -0.97522815940565,
+              "markout_bps": -0.60565068809014
+            },
+            {
+              "seconds": 30,
+              "capture_bps": 0.36957747131542207,
+              "mid_move_bps": -1.1543608303369806,
+              "markout_bps": -0.784783359021823
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

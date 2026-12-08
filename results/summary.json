@@ -1,0 +1,102 @@
+{
+  "market": "binance-futures/BTCUSDT",
+  "clock": "exchange_timestamp_us",
+  "quote_age_ms": 500,
+  "days": [
+    {
+      "date": "2026-10-01",
+      "quotes": 1848343,
+      "counts": {
+        "trades": 3246752,
+        "pre_outside_quote_window": 102,
+        "retained": 3237906,
+        "post_1s_stale_quote": 4190,
+        "post_5s_stale_quote": 1176,
+        "pre_stale_quote": 1669,
+        "post_30s_stale_quote": 1325,
+        "post_30s_outside_quote_window": 356,
+        "post_5s_outside_quote_window": 20,
+        "post_1s_outside_quote_window": 8
+      },
+      "means": [
+        {
+          "seconds": 1,
+          "capture_bps": 0.28928897294795963,
+          "mid_move_bps": -0.8102335179341374,
+          "markout_bps": -0.5209445449853833
+        },
+        {
+          "seconds": 5,
+          "capture_bps": 0.28928897294795963,
+          "mid_move_bps": -0.8987204580744275,
+          "markout_bps": -0.6094314851266303
+        },
+        {
+          "seconds": 30,
+          "capture_bps": 0.28928897294795963,
+          "mid_move_bps": -0.9690248252419619,
+          "markout_bps": -0.6797358522940046
+        }
+      ],
+      "inputs": {
+        "quotes": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz",
+          "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34",
+          "bytes": 24034504
+        },
+        "trades": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/10/01/BTCUSDT.csv.gz",
+          "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3",
+          "bytes": 24112509
+        }
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "quotes": 1439837,
+      "counts": {
+        "trades": 1190743,
+        "retained": 1183296,
+        "post_5s_stale_quote": 1313,
+        "post_30s_stale_quote": 1901,
+        "post_1s_stale_quote": 881,
+        "pre_stale_quote": 2917,
+        "post_30s_outside_quote_window": 358,
+        "post_5s_outside_quote_window": 74,
+        "post_1s_outside_quote_window": 3
+      },
+      "means": [
+        {
+          "seconds": 1,
+          "capture_bps": 0.32081197631868846,
+          "mid_move_bps": -0.7897038637036652,
+          "markout_bps": -0.4688918873851083
+        },
+        {
+          "seconds": 5,
+          "capture_bps": 0.32081197631868846,
+          "mid_move_bps": -0.8967208628480534,
+          "markout_bps": -0.5759088865295355
+        },
+        {
+          "seconds": 30,
+          "capture_bps": 0.32081197631868846,
+          "mid_move_bps": -1.0478698196183116,
+          "markout_bps": -0.7270578432992417
+        }
+      ],
+      "inputs": {
+        "quotes": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz",
+          "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b",
+          "bytes": 17613470
+        },
+        "trades": {
+          "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/11/01/BTCUSDT.csv.gz",
+          "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4",
+          "bytes": 9541742
+        }
+      }
+    }
+  ]
+}

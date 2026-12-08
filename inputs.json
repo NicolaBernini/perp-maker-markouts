@@ -1,0 +1,26 @@
+{
+  "2026-10-01": {
+    "quotes": {
+      "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz",
+      "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34",
+      "bytes": 24034504
+    },
+    "trades": {
+      "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/10/01/BTCUSDT.csv.gz",
+      "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3",
+      "bytes": 24112509
+    }
+  },
+  "2026-11-01": {
+    "quotes": {
+      "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz",
+      "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b",
+      "bytes": 17613470
+    },
+    "trades": {
+      "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/11/01/BTCUSDT.csv.gz",
+      "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4",
+      "bytes": 9541742
+    }
+  }
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="424" viewBox="0 0 800 424" role="img">
+<title>BTCUSDT observed maker markouts (basis points)</title>
+<rect width="800" height="424" fill="#ffffff"/>
+<g font-family="sans-serif" fill="#202830">
+<text x="30" y="34" font-size="21">BTCUSDT | Observed maker markouts</text>
+<text x="30" y="57" font-size="13">Mean bps per matched trade, before fees | Shared y-axis</text>
+<text x="85.0" y="84" font-size="13">2026-10-01 UTC | n=3,237,906</text>
+<path d="M85.0,319.00 h302.0" stroke="#e2e8ee"/>
+<text x="76" y="323.00" text-anchor="end" font-size="10">-1.21</text>
+<path d="M85.0,264.00 h302.0" stroke="#e2e8ee"/>
+<text x="76" y="268.00" text-anchor="end" font-size="10">-0.788</text>
+<path d="M85.0,209.00 h302.0" stroke="#e2e8ee"/>
+<text x="76" y="213.00" text-anchor="end" font-size="10">-0.364</text>
+<path d="M85.0,161.88 h302.0" stroke="#7a8694"/>
+<text x="76" y="165.88" text-anchor="end" font-size="10">0</text>
+<path d="M85.0,154.00 h302.0" stroke="#e2e8ee"/>
+<path d="M85.0,99.00 h302.0" stroke="#e2e8ee"/>
+<text x="76" y="103.00" text-anchor="end" font-size="10">0.485</text>
+<text x="135.33" y="340" text-anchor="middle" font-size="12">1s</text>
+<text x="236.00" y="340" text-anchor="middle" font-size="12">5s</text>
+<text x="336.67" y="340" text-anchor="middle" font-size="12">30s</text>
+<polyline points="135.33,124.38 236.00,124.38 336.67,124.38" fill="none" stroke="#007e87" stroke-width="2"/>
+<circle cx="135.33" cy="124.38" r="4" fill="#007e87"/>
+<circle cx="236.00" cy="124.38" r="4" fill="#007e87"/>
+<circle cx="336.67" cy="124.38" r="4" fill="#007e87"/>
+<polyline points="135.33,266.91 236.00,278.38 336.67,287.49" fill="none" stroke="#b94c22" stroke-width="2"/>
+<circle cx="135.33" cy="266.91" r="4" fill="#b94c22"/>
+<circle cx="236.00" cy="278.38" r="4" fill="#b94c22"/>
+<circle cx="336.67" cy="287.49" r="4" fill="#b94c22"/>
+<polyline points="135.33,229.41 236.00,240.88 336.67,249.99" fill="none" stroke="#334bb0" stroke-width="2"/>
+<circle cx="135.33" cy="229.41" r="4" fill="#334bb0"/>
+<circle cx="236.00" cy="240.88" r="4" fill="#334bb0"/>
+<circle cx="336.67" cy="249.99" r="4" fill="#334bb0"/>
+<text x="415.0" y="84" font-size="13">2026-11-01 UTC | n=1,183,296</text>
+<path d="M415.0,319.00 h302.0" stroke="#e2e8ee"/>
+<path d="M415.0,264.00 h302.0" stroke="#e2e8ee"/>
+<path d="M415.0,209.00 h302.0" stroke="#e2e8ee"/>
+<path d="M415.0,161.88 h302.0" stroke="#7a8694"/>
+<path d="M415.0,154.00 h302.0" stroke="#e2e8ee"/>
+<path d="M415.0,99.00 h302.0" stroke="#e2e8ee"/>
+<text x="465.33" y="340" text-anchor="middle" font-size="12">1s</text>
+<text x="566.00" y="340" text-anchor="middle" font-size="12">5s</text>
+<text x="666.67" y="340" text-anchor="middle" font-size="12">30s</text>
+<polyline points="465.33,120.29 566.00,120.29 666.67,120.29" fill="none" stroke="#007e87" stroke-width="2"/>
+<circle cx="465.33" cy="120.29" r="4" fill="#007e87"/>
+<circle cx="566.00" cy="120.29" r="4" fill="#007e87"/>
+<circle cx="666.67" cy="120.29" r="4" fill="#007e87"/>
+<polyline points="465.33,264.24 566.00,278.12 666.67,297.71" fill="none" stroke="#b94c22" stroke-width="2"/>
+<circle cx="465.33" cy="264.24" r="4" fill="#b94c22"/>
+<circle cx="566.00" cy="278.12" r="4" fill="#b94c22"/>
+<circle cx="666.67" cy="297.71" r="4" fill="#b94c22"/>
+<polyline points="465.33,222.66 566.00,236.53 666.67,256.12" fill="none" stroke="#334bb0" stroke-width="2"/>
+<circle cx="465.33" cy="222.66" r="4" fill="#334bb0"/>
+<circle cx="566.00" cy="236.53" r="4" fill="#334bb0"/>
+<circle cx="666.67" cy="256.12" r="4" fill="#334bb0"/>
+<circle cx="89" cy="381" r="4" fill="#007e87"/><text x="100" y="385" font-size="13">At-fill capture</text>
+<circle cx="289" cy="381" r="4" fill="#b94c22"/><text x="300" y="385" font-size="13">Signed mid move</text>
+<circle cx="489" cy="381" r="4" fill="#334bb0"/><text x="500" y="385" font-size="13">Net markout</text>
+</g></svg>
