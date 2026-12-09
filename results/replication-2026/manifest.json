@@ -1,0 +1,204 @@
+{
+  "market": "binance-futures/BTCUSDT",
+  "clock": "exchange_timestamp_us",
+  "max_quote_age_ms": 500,
+  "horizons_seconds": [
+    1,
+    5,
+    30
+  ],
+  "days": [
+    {
+      "date": "2026-01-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/01/01/BTCUSDT.csv.gz",
+        "sha256": "e4aaee2b9f85016a5198e0cace5755dbd789c0f6f47ac0fc802c8f4b533833f6",
+        "bytes": 9691108
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/01/01/BTCUSDT.csv.gz",
+        "sha256": "90cbc80ce2657f15b289f19aca84c70866154bb6c36ef3999508f23a58dc29d6",
+        "bytes": 10352785
+      }
+    },
+    {
+      "date": "2026-02-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/02/01/BTCUSDT.csv.gz",
+        "sha256": "dfd19ab53abbc90118ce3c861521ecb17dbed6ce7bcc7410c07f296460454508",
+        "bytes": 57631972
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/02/01/BTCUSDT.csv.gz",
+        "sha256": "d8e10873138fbe3ab810e45d909b3da051384bbe32f2f7dafbb09b86ff9b4d93",
+        "bytes": 17429087
+      }
+    },
+    {
+      "date": "2026-03-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/03/01/BTCUSDT.csv.gz",
+        "sha256": "50d3762a883f3f1cddc6869bbc2dbaaacf5bb52637ac0b51b85ae4dfcafdcb50",
+        "bytes": 50842755
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/03/01/BTCUSDT.csv.gz",
+        "sha256": "0985a435f87efce077607bf9da1f41108f70ec2c1a933a1748665fd9dc658ef6",
+        "bytes": 16427682
+      }
+    },
+    {
+      "date": "2026-04-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/04/01/BTCUSDT.csv.gz",
+        "sha256": "31959ff7bcf8aae71fe4826987a6cbafc7897c6e881a2d555b89b99ac4def804",
+        "bytes": 33823287
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/04/01/BTCUSDT.csv.gz",
+        "sha256": "b3d6784551e2608c1a6abe5ab030ea8c284149272bcf847d91c6b95aa8a9c259",
+        "bytes": 16656428
+      }
+    },
+    {
+      "date": "2026-05-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/05/01/BTCUSDT.csv.gz",
+        "sha256": "272f6d8ac29d14098c27d9fdaf95795ac5ed371024a000f279feaa38cf5605e1",
+        "bytes": 26110327
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/05/01/BTCUSDT.csv.gz",
+        "sha256": "bb600e81f2065649a4c7b7bdfabe1758e59310525aa332e31203835034acab34",
+        "bytes": 15256829
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/06/01/BTCUSDT.csv.gz",
+        "sha256": "f1f695bf6ef198f209a115250d1b99194bb21dfa4693cab2dcb4a10a969be53e",
+        "bytes": 34960370
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/06/01/BTCUSDT.csv.gz",
+        "sha256": "9e54a9d422d0861b383d525fe97c84267f1eec5fc8ad1320e95761582ae16891",
+        "bytes": 24494899
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/07/01/BTCUSDT.csv.gz",
+        "sha256": "eefc51c11e55b6d0224e760479bff87fc1f052773ae3c8ae08700395fa229a87",
+        "bytes": 41982532
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/07/01/BTCUSDT.csv.gz",
+        "sha256": "ff66c4ced54ac9c0a3bfcf79ca941717323bcc0f7c50a452bf9c3b45e8e36ed2",
+        "bytes": 25766346
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/08/01/BTCUSDT.csv.gz",
+        "sha256": "27622702d5e33e6d374ec3d6f9040e8d7550ca9229641bccb6289d64256e4afe",
+        "bytes": 8954358
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/08/01/BTCUSDT.csv.gz",
+        "sha256": "8cf82a51568270dfaf303d8df725596b1748a8dfc79fbc1bc2a0f687dcd2e3b1",
+        "bytes": 12937638
+      }
+    },
+    {
+      "date": "2026-09-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/09/01/BTCUSDT.csv.gz",
+        "sha256": "2686d38f10b30df1dd0d3058fe0efda5fc89e6f427b57d1e3c231ceda3ee4430",
+        "bytes": 27906263
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/09/01/BTCUSDT.csv.gz",
+        "sha256": "9ba4b4763cf5ad96f501815764eefdfb840ae97bbed6f2c7d019e303da4cd4c8",
+        "bytes": 24635179
+      }
+    },
+    {
+      "date": "2026-10-01",
+      "cohort": "reference",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/10/01/BTCUSDT.csv.gz",
+        "sha256": "340154b7b0c23e93bc600a318004ef805716c6a94a676421369e3f7df4d16cb3",
+        "bytes": 24112509
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/10/01/BTCUSDT.csv.gz",
+        "sha256": "b7b1cabb3899db6d1a91ba87920a6a4a5dd5786a3fe2eb133ea781ec84c94d34",
+        "bytes": 24034504
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "cohort": "reference",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/11/01/BTCUSDT.csv.gz",
+        "sha256": "635a750afca5659cf7848487a1a8105e9dd8a38ce57254689b77ee7ec596efc4",
+        "bytes": 9541742
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/11/01/BTCUSDT.csv.gz",
+        "sha256": "d06e2c9e412b2de4b38c1880a515a7cf85a9aea4c02966fa5f900762e155788b",
+        "bytes": 17613470
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "cohort": "new",
+      "trades": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/trades/2026/12/01/BTCUSDT.csv.gz",
+        "sha256": "0b2fd163dc60f06a32d7fe300d18612bcd27bd599ef76b4702effbe638b44824",
+        "bytes": 42444507
+      },
+      "quotes": {
+        "status": "available",
+        "url": "https://datasets.tardis.dev/v1/binance-futures/quotes/2026/12/01/BTCUSDT.csv.gz",
+        "sha256": "9daa8ca446b88f44c0abc7483c318b505c5aa33217b64386e339b27bebb62d93",
+        "bytes": 32487085
+      }
+    }
+  ]
+}

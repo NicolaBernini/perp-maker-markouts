@@ -6,6 +6,15 @@ How much of the price advantage on observed BTCUSDT maker fills survives the nex
 
 On both days, the mean at-fill price advantage was positive, but the subsequent mid-price move more than offset it at all three horizons, before fees and rebates. At 1 second the mean markout ranged from **−0.54 to −0.47 bps** across the tested clock and quote-age choices. This describes two sessions, not a trading strategy or a prediction of maker profitability.
 
+## v0.2: 2026 first-of-month replication
+
+The one-second mean markout was negative in **all 10 added BTCUSDT sessions**,
+before fees and rebates. The median of the new session means was **−0.584 bps**.
+October and November are the original reference sessions.
+[Daily chart](results/replication-2026/daily.svg) ·
+[Daily results](results/replication-2026/daily.csv) ·
+[Method and reproduction](docs/replication-2026.md)
+
 ## Reproduce
 
 Python 3.11+; no third-party packages.
